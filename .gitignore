@@ -1,0 +1,4 @@
+index.html
+dist/
+__pycache__/
+*.pyc

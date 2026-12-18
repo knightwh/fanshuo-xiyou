@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="饭说西游——一顿饭的功夫，带你听一段不一样的西游记。全书十七章。">
+<title>饭说西游</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('fanshuo.theme')||'light'}catch(e){}</script>
+<style>
+:root{color-scheme:light;--bg:#f8f5ee;--paper:#fffdf8;--ink:#35291f;--muted:#796a5a;--line:#e3d9c9;--accent:#7b471f;--accent-soft:#f0e4d1;--olive:#666b3e;--shadow:0 24px 60px #5b351d18;--font:20px;--serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;--ui:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b1916;--paper:#24211d;--ink:#e9dfd0;--muted:#b5a797;--line:#423b32;--accent:#e4b681;--accent-soft:#3b2d20;--olive:#bec087;--shadow:0 24px 60px #0003}
+:root[data-theme=sepia]{color-scheme:light;--bg:#efe2c8;--paper:#f9edcf;--ink:#3f3325;--muted:#77634d;--line:#d9c5a2;--accent:#754719;--accent-soft:#e9d3ad;--olive:#62683e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--ink);font:16px var(--ui)}a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit}button,a,select{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:4px}button{cursor:pointer}img{max-width:100%;display:block}button[disabled]{opacity:.4;cursor:default}.skip-link{position:fixed;left:12px;top:-80px;z-index:10;background:var(--paper);padding:12px}.skip-link:focus{top:12px}.hidden{display:none!important}
+.top{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(16px,4vw,54px);background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:.12em;white-space:nowrap;color:var(--accent)}.controls{display:flex;align-items:center;gap:8px}.control{background:none;border:1px solid var(--line);border-radius:7px;padding:8px 12px;min-height:38px;white-space:nowrap;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:6px}.control:hover{background:var(--accent-soft)}.chapter-select{max-width:200px;padding:7px 9px;background:var(--paper);border:1px solid var(--line);border-radius:7px;min-height:38px;font-size:13px}.reading-controls{display:none;gap:8px;align-items:center}.reader-mode .reading-controls{display:flex}.theme-menu{position:relative}.theme-menu summary{list-style:none;cursor:pointer}.theme-menu summary::-webkit-details-marker{display:none}.theme-options{position:absolute;top:46px;right:0;min-width:136px;display:grid;gap:3px;padding:6px;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:8px;background:var(--paper)}.theme-options button{padding:10px 14px;text-align:left;border:0;background:transparent;border-radius:5px;white-space:nowrap}.theme-options button:hover,.theme-options button[aria-pressed=true]{background:var(--accent-soft)}.reading-line{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--line);display:none}.reader-mode .reading-line{display:block}.reading-line span{display:block;width:0;height:100%;background:var(--accent);transition:width .1s linear}
+.home{max-width:1080px;margin:auto;padding:64px 30px 48px}.hero{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);align-items:center;gap:clamp(40px,8vw,104px);padding:18px 0 68px}.cover{width:100%;aspect-ratio:2/3;object-fit:contain;border-radius:4px 10px 10px 4px;box-shadow:var(--shadow);background:#fff;outline:1px solid #a68b742a}.hero-text h1{font:700 clamp(44px,6vw,78px)/1.2 var(--serif);color:var(--accent);letter-spacing:.14em;margin:0 0 23px}.tagline{font:400 clamp(20px,2.5vw,27px)/1.8 var(--serif);margin:0 0 20px;max-width:24em}.meta{color:var(--muted);font-size:14px;letter-spacing:.04em;margin:0 0 26px}.intro{font:17px/1.9 var(--serif);max-width:31em;color:var(--muted);margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.primary{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:var(--paper);border:1px solid var(--accent);padding:13px 24px;border-radius:6px;font-weight:650;letter-spacing:.07em}.secondary{background:transparent;border:1px solid var(--line);padding:12px 18px;border-radius:6px;font:14px var(--ui);color:var(--ink)}.secondary:hover{background:var(--accent-soft)}.resume-info{margin:14px 0 0;color:var(--muted);font-size:13px}.contents{scroll-margin-top:84px;border-top:1px solid var(--line);padding-top:30px}.contents-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}.contents h2{font:700 26px var(--serif);letter-spacing:.12em;margin:0}.contents-head span{color:var(--muted);font-size:14px}.toc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}.toc-item{display:grid;grid-template-columns:8em 1fr 14px;align-items:center;padding:15px 12px;border-bottom:1px solid var(--line);border-radius:3px;gap:7px;min-width:0}.toc-item span{font-size:13px;color:var(--muted)}.toc-item b{font:600 18px var(--serif)}.toc-arrow{text-align:right;font-size:19px!important}.toc-item:hover{background:var(--accent-soft)}.footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);max-width:1020px;margin:28px auto 0;padding:22px 0 36px;text-align:center}
+.reader-shell{max-width:1160px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(35px,5vw,75px);margin:0 auto;padding:36px 30px 0}.reader-mode .home{display:none}.reader-shell:not(.visible){display:none}.rail{align-self:start;position:sticky;top:96px;max-height:calc(100vh - 112px);overflow:auto;padding:0 14px 12px 0;border-right:1px solid var(--line)}.rail-label{color:var(--muted);font-size:12px;margin:0 0 12px 10px}.rail nav{display:grid;gap:3px}.rail nav a{display:flex;gap:8px;align-items:baseline;padding:8px 10px;border-radius:5px;white-space:nowrap}.rail nav a span{color:var(--muted);font-size:11px;min-width:49px}.rail nav a b{font:600 14px var(--serif)}.rail nav a:hover,.rail nav a[aria-current=page]{background:var(--accent-soft);color:var(--accent)}
+.chapter{max-width:760px;margin:0 auto;padding:20px 0 42px;min-width:0}.chapter-head{text-align:center;margin:0 0 38px}.chapter-number{margin:0 0 10px;color:var(--muted);font-size:15px;letter-spacing:.16em}.chapter h1{font:700 clamp(32px,4vw,45px)/1.35 var(--serif);letter-spacing:.12em;color:var(--accent);margin:0 0 20px}.chapter-art{width:288px;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:5px;box-shadow:0 6px 28px #50301d0c;margin:0 auto;background:white}.prose{font:400 var(--font)/1.95 var(--serif);letter-spacing:.035em;overflow-wrap:break-word;word-break:normal;text-align:justify;text-justify:inter-ideograph;color:var(--ink)}.prose p{margin:0 0 1.1em;white-space:pre-line}.prose .scene-break{text-align:center;color:var(--muted);letter-spacing:.25em;margin:1.7em 0}.prose .end-mark{text-align:center;margin:2.3em 0}.page-nav{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:24px;border-top:1px solid var(--line)}.page-link{padding:16px 18px;border:1px solid var(--line);display:grid;gap:7px;border-radius:6px;background:var(--paper);font:650 18px var(--serif)}.page-link:hover{border-color:var(--accent);background:var(--accent-soft)}.page-link small{font:12px var(--ui);color:var(--muted)}.page-link.next{text-align:right}.font-controls{display:flex;gap:4px}.font-controls button{padding:7px 9px;min-width:35px}
+@media(max-width:850px){.home{padding:40px 24px}.hero{grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:32px}.reader-shell{display:block;max-width:760px;padding:26px 24px 0}.rail{display:none}.chapter{padding-top:12px}.toc-item{grid-template-columns:5.8em 1fr 12px;padding-inline:6px}.chapter-select{max-width:145px}}
+@media(max-width:580px){.top{height:56px;padding:0 12px;gap:5px}.brand{font-size:17px;letter-spacing:.02em}.controls,.reading-controls,.reader-mode .reading-controls{gap:5px}.control{min-height:34px;padding:6px 8px;font-size:12px}.theme-menu summary{padding:6px 8px}.chapter-select{max-width:111px;font-size:12px;min-height:34px;padding:4px}.font-controls button{min-width:26px;padding:6px 5px}.reader-mode .contents-link{display:none}.hero{display:flex;flex-direction:column;gap:24px;padding:0 0 36px;align-items:center}.cover{width:min(66vw,254px)}.hero-text{text-align:center;max-width:460px}.hero-text h1{font-size:41px;margin:0 0 14px;letter-spacing:.12em}.tagline{font-size:20px;line-height:1.6;margin:0 auto 10px}.meta{margin:0 0 16px}.intro{font-size:16px;margin-bottom:24px}.actions{justify-content:center}.home{padding:29px 19px 20px}.toc-grid{grid-template-columns:1fr;gap:0}.toc-item{grid-template-columns:7em 1fr 15px;padding:14px 7px}.chapter-art{width:232px}.chapter-head{margin-bottom:28px}.chapter h1{font-size:34px;margin-bottom:16px}.chapter-number{font-size:13px}.reader-shell{padding:22px 22px 0}.prose{line-height:1.88;letter-spacing:.02em;text-align:start}.prose p{margin-bottom:1em}}
+@media(max-width:370px){.chapter-select{max-width:84px}.brand{font-size:16px}.reader-shell{padding-inline:17px}.theme-menu summary{padding-inline:5px}}
+@media print{.top,.rail,.page-nav,.home,.footer{display:none!important}.reader-shell{display:block!important;margin:0;padding:0;max-width:none}.chapter{display:block!important;max-width:none;page-break-before:always}.chapter:first-child{page-break-before:auto}.chapter-art{width:180px}.prose{font-size:12pt;color:#000}.chapter-head{margin-bottom:20px}.chapter h1{color:#000}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reading-line span{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="top">
+<a class="brand" href="#home" aria-label="饭说西游首页">饭说西游</a>
+<div class="controls">
+<a class="control contents-link" href="#contents">目录</a>
+<div class="reading-controls"><select id="chapter-select" class="chapter-select" aria-label="选择章节">@@OPTIONS@@</select><div class="font-controls" aria-label="字号调节"><button class="control" type="button" id="font-down" title="减小字号" aria-label="减小字号">A−</button><button class="control" type="button" id="font-up" title="增大字号" aria-label="增大字号">A+</button></div></div>
+<details class="theme-menu"><summary class="control" aria-label="阅读主题">主题</summary><div class="theme-options"><button data-theme-choice="light" type="button">浅色</button><button data-theme-choice="sepia" type="button">护眼</button><button data-theme-choice="dark" type="button">深色</button></div></details>
+</div><div class="reading-line" aria-hidden="true"><span id="progress"></span></div>
+</header>
+<main id="main">
+<section class="home" id="home">
+<div class="hero">
+<img class="cover" src="@@COVER@@" alt="《饭说西游》封面：两位小和尚捧碗吃饭，饭菜热气化作西行四人的剪影" width="1024" height="1536">
+<div class="hero-text"><h1>饭说西游</h1><p class="tagline">一顿饭的功夫，<br>带你听一段不一样的西游记。</p><p class="meta">全书 17 章　·　约 @@COUNT@@ 万字</p>
+<p class="intro">灵山后厨，阿难与迦叶一边做饭，一边说起一位自东土而来的取经人。同一个故事，在两人口中，却是两番模样。</p>
+<div class="actions"><a class="primary" id="start" href="#chapter-01">开始阅读　→</a><button class="secondary hidden" id="resume" type="button">继续阅读</button><button class="secondary" id="download" type="button">下载全文 TXT</button></div><p class="resume-info hidden" id="resume-info"></p>
+</div></div>
+<section class="contents" id="contents" aria-labelledby="contents-title"><div class="contents-head"><h2 id="contents-title">目录</h2><span>从淘米到洗碗</span></div><nav class="toc-grid" aria-label="全书目录">@@TOC@@</nav></section>
+<footer class="footer">饭说西游</footer>
+</section>
+<section class="reader-shell" id="reader">
+<aside class="rail"><p class="rail-label">全书目录</p><nav aria-label="章节目录">@@RAIL@@</nav></aside>
+<div class="chapters">@@ARTICLES@@</div>
+</section>
+</main>
+<noscript><style>.reader-shell:not(.visible){display:block}.rail,.controls,.actions{display:none}.chapter{display:block}</style></noscript>
+<script>
+(()=>{'use strict';
+const $=(s)=>document.querySelector(s), $$=(s)=>[...document.querySelectorAll(s)];
+const get=(k,f)=>{try{return localStorage.getItem('fanshuo.'+k)||f}catch{return f}},set=(k,v)=>{try{localStorage.setItem('fanshuo.'+k,v)}catch{}};
+const chapters=$$('.chapter'), reader=$('#reader'), progress=$('#progress'), select=$('#chapter-select'), resumeButton=$('#resume'), resumeInfo=$('#resume-info');
+let active=null, restoring=false, preserve=null, raf=0, font=Math.min(27,Math.max(16,Number(get('font','20'))||20));
+function setFont(n){font=Math.min(27,Math.max(16,n));document.documentElement.style.setProperty('--font',font+'px');set('font',font);$('#font-down').disabled=font<=16;$('#font-up').disabled=font>=27;}
+setFont(font);
+$('#font-down').addEventListener('click',()=>setFont(font-1));$('#font-up').addEventListener('click',()=>setFont(font+1));
+function setTheme(t){if(!['light','sepia','dark'].includes(t))t='light';document.documentElement.dataset.theme=t;set('theme',t);$$('[data-theme-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeChoice===t)));}
+setTheme(get('theme','light'));$$('[data-theme-choice]').forEach(b=>b.addEventListener('click',()=>{setTheme(b.dataset.themeChoice);$('.theme-menu').open=false;}));
+function readBookmark(){try{const b=JSON.parse(get('bookmark','null'));return b&&chapters.some(c=>c.id===b.id)?b:null;}catch{return null;}}
+function updateResume(){const b=readBookmark();if(b){const c=chapters.find(c=>c.id===b.id);resumeButton.classList.remove('hidden');resumeInfo.classList.remove('hidden');resumeInfo.textContent='上次读到：'+c.querySelector('.chapter-number').textContent+' '+c.querySelector('h1').textContent;}}
+function updateScroll(){raf=0;if(!active||restoring)return;const range=Math.max(1,document.documentElement.scrollHeight-innerHeight), fraction=Math.max(0,Math.min(1,scrollY/range));progress.style.width=(fraction*100).toFixed(2)+'%';set('bookmark',JSON.stringify({id:active.id,fraction}));}
+function scheduleSave(){if(!raf)raf=requestAnimationFrame(updateScroll);}
+function goTo(id, resume=false){preserve=resume?readBookmark():null;if(location.hash==='#'+id){render();}else location.hash=id;}
+let first=true;
+function render(){
+ const hash=location.hash.slice(1);const old=active;active=chapters.find(c=>c.id===hash)||null;
+ restoring=true;document.body.classList.toggle('reader-mode',!!active);reader.classList.toggle('visible',!!active);
+ chapters.forEach(c=>c.hidden=c!==active);$$('.rail nav a').forEach(a=>a.toggleAttribute('aria-current',a.hash==='#'+hash));if(active){const current=$('.rail nav a[href="#'+hash+'"]');if(current)current.setAttribute('aria-current','page');select.value=active.id;document.title=active.querySelector('.chapter-number').textContent+' '+active.querySelector('h1').textContent+' · 饭说西游';
+ const b=preserve||(first?readBookmark():null);preserve=null;
+ requestAnimationFrame(()=>{let y=0;if(b&&b.id===active.id)y=b.fraction*Math.max(0,document.documentElement.scrollHeight-innerHeight);window.scrollTo({top:y,behavior:'instant'});progress.style.width=(b&&b.id===active.id?b.fraction*100:0)+'%';restoring=false;updateScroll();first=false;});
+ }else{document.title='饭说西游';updateResume();requestAnimationFrame(()=>{if(hash==='contents')$('#contents').scrollIntoView({behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});restoring=false;first=false;});}
+}
+window.addEventListener('hashchange',render);window.addEventListener('scroll',scheduleSave,{passive:true});window.addEventListener('pagehide',updateScroll);
+select.addEventListener('change',()=>goTo(select.value));resumeButton.addEventListener('click',()=>{let b=readBookmark();if(b)goTo(b.id,true);});
+$('#download').addEventListener('click',()=>{let s='饭说西游\n\n'+chapters.map(c=>c.querySelector('.chapter-number').textContent+'　'+c.querySelector('h1').textContent+'\n\n'+[...c.querySelectorAll('.prose p')].map(p=>p.textContent).join('\n\n')).join('\n\n\n');const url=URL.createObjectURL(new Blob([s],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='饭说西游.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+document.addEventListener('keydown',e=>{if(!active||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||/^(BUTTON|SELECT|INPUT|TEXTAREA|SUMMARY|A)$/.test(document.activeElement.tagName))return;const i=chapters.indexOf(active);if(e.key==='ArrowLeft'&&i>0)goTo(chapters[i-1].id);if(e.key==='ArrowRight'&&i<chapters.length-1)goTo(chapters[i+1].id);});
+render();
+})();
+</script>
+</body></html>
